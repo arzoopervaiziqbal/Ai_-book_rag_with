@@ -1,0 +1,98 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "Chapter 01 Introduction to Physical AI",
+              "path": "/docs/Chapter 01 Introduction to Physical AI",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 02 Embodied Intelligence and Humanoid Robots",
+              "path": "/docs/Chapter 02 Embodied Intelligence and Humanoid Robots",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 03 Sensors and Perception in Physical AI",
+              "path": "/docs/Chapter 03 Sensors and Perception in Physical AI",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 04 ROS 2 – The Robotic Nervous System",
+              "path": "/docs/Chapter 04 ROS 2 – The Robotic Nervous System",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 05 Programming Robots with ROS 2 and Python",
+              "path": "/docs/Chapter 05 Programming Robots with ROS 2 and Python",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 06 Robot Simulation and Digital Twins with Gazebo",
+              "path": "/docs/Chapter 06 Robot Simulation and Digital Twins with Gazebo",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 07 High-Fidelity Visualization with Unity",
+              "path": "/docs/Chapter 07 High-Fidelity Visualization with Unity",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 08 NVIDIA Isaac and the AI Robot Brain",
+              "path": "/docs/Chapter 08 NVIDIA Isaac and the AI Robot Brain",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 09 Navigation, SLAM, and Autonomous Movement",
+              "path": "/docs/Chapter 09 Navigation, SLAM, and Autonomous Movement",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter10 Vision-Language-Action and Conversational Robotics",
+              "path": "/docs/Chapter10 Vision-Language-Action and Conversational Robotics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-extras/manage-docs-versions",
+              "path": "/docs/tutorial-extras/manage-docs-versions",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-extras/translate-your-site",
+              "path": "/docs/tutorial-extras/translate-your-site",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/tutorial---extras",
+              "path": "/docs/category/tutorial---extras",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

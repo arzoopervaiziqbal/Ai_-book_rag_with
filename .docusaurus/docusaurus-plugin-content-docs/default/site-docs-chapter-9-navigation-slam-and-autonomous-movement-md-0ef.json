@@ -1,0 +1,20 @@
+{
+  "id": "Chapter9 Navigation, SLAM, and Autonomous Movement",
+  "title": "Chapter9 Navigation, SLAM, and Autonomous Movement",
+  "description": "Autonomous robots need to understand where they are and how to move safely. This is achieved using SLAM (Simultaneous Localization and Mapping).",
+  "source": "@site/docs/Chapter9 Navigation, SLAM, and Autonomous Movement.md",
+  "sourceDirName": ".",
+  "slug": "/Chapter9 Navigation, SLAM, and Autonomous Movement",
+  "permalink": "/docs/Chapter9 Navigation, SLAM, and Autonomous Movement",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Chapter9 Navigation, SLAM, and Autonomous Movement.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter10 Vision-Language-Action and Conversational Robotics",
+    "permalink": "/docs/Chapter10 Vision-Language-Action and Conversational Robotics"
+  }
+}

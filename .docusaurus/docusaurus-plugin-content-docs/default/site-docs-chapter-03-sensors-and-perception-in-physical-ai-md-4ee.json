@@ -1,0 +1,23 @@
+{
+  "id": "Chapter 03 Sensors and Perception in Physical AI",
+  "title": "Chapter 03 Sensors and Perception in Physical AI",
+  "description": "Sensors give robots the ability to perceive the physical world. Without sensors, robots would not be able to see, hear, or understand their surroundings.",
+  "source": "@site/docs/Chapter 03 Sensors and Perception in Physical AI.md",
+  "sourceDirName": ".",
+  "slug": "/Chapter 03 Sensors and Perception in Physical AI",
+  "permalink": "/docs/Chapter 03 Sensors and Perception in Physical AI",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 02 Embodied Intelligence and Humanoid Robots",
+    "permalink": "/docs/Chapter 02 Embodied Intelligence and Humanoid Robots"
+  },
+  "next": {
+    "title": "Chapter 04 ROS 2 – The Robotic Nervous System",
+    "permalink": "/docs/Chapter 04 ROS 2 – The Robotic Nervous System"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "Chapter 08 NVIDIA Isaac and the AI Robot Brain",
+  "title": "Chapter 08 NVIDIA Isaac and the AI Robot Brain",
+  "description": "NVIDIA Isaac is a robotics platform that provides tools for simulation, perception, navigation, and reinforcement learning.",
+  "source": "@site/docs/Chapter 08 NVIDIA Isaac and the AI Robot Brain.md",
+  "sourceDirName": ".",
+  "slug": "/Chapter 08 NVIDIA Isaac and the AI Robot Brain",
+  "permalink": "/docs/Chapter 08 NVIDIA Isaac and the AI Robot Brain",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 07 High-Fidelity Visualization with Unity",
+    "permalink": "/docs/Chapter 07 High-Fidelity Visualization with Unity"
+  },
+  "next": {
+    "title": "Chapter 09 Navigation, SLAM, and Autonomous Movement",
+    "permalink": "/docs/Chapter 09 Navigation, SLAM, and Autonomous Movement"
+  }
+}

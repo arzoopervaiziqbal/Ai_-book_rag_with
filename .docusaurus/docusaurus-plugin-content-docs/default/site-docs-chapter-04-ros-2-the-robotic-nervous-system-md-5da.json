@@ -1,0 +1,23 @@
+{
+  "id": "Chapter 04 ROS 2 – The Robotic Nervous System",
+  "title": "Chapter 04 ROS 2 – The Robotic Nervous System",
+  "description": "ROS 2, or Robot Operating System 2, is the backbone of modern robotic systems. It acts as a communication layer between sensors, controllers, and AI models.",
+  "source": "@site/docs/Chapter 04 ROS 2 – The Robotic Nervous System.md",
+  "sourceDirName": ".",
+  "slug": "/Chapter 04 ROS 2 – The Robotic Nervous System",
+  "permalink": "/docs/Chapter 04 ROS 2 – The Robotic Nervous System",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 03 Sensors and Perception in Physical AI",
+    "permalink": "/docs/Chapter 03 Sensors and Perception in Physical AI"
+  },
+  "next": {
+    "title": "Chapter 05 Programming Robots with ROS 2 and Python",
+    "permalink": "/docs/Chapter 05 Programming Robots with ROS 2 and Python"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "Chapter 02 Embodied Intelligence and Humanoid Robots",
+  "title": "Chapter 02 Embodied Intelligence and Humanoid Robots",
+  "description": "Embodied Intelligence means intelligence that exists inside a physical body. The body allows an AI system to learn through movement, interaction, and sensory feedback.",
+  "source": "@site/docs/Chapter 02 Embodied Intelligence and Humanoid Robots.md",
+  "sourceDirName": ".",
+  "slug": "/Chapter 02 Embodied Intelligence and Humanoid Robots",
+  "permalink": "/docs/Chapter 02 Embodied Intelligence and Humanoid Robots",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 01 Introduction to Physical AI",
+    "permalink": "/docs/Chapter 01 Introduction to Physical AI"
+  },
+  "next": {
+    "title": "Chapter 03 Sensors and Perception in Physical AI",
+    "permalink": "/docs/Chapter 03 Sensors and Perception in Physical AI"
+  }
+}

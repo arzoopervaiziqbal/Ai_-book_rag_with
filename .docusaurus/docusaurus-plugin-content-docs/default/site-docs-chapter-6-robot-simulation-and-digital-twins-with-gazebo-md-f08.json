@@ -1,0 +1,24 @@
+{
+  "id": "Chapter6 Robot Simulation and Digital Twins with Gazebo",
+  "title": "Chapter6 Robot Simulation and Digital Twins with Gazebo",
+  "description": "Gazebo is a physics-based simulation tool used to create digital twins of robots. A digital twin is a virtual version of a real robot.",
+  "source": "@site/docs/Chapter6 Robot Simulation and Digital Twins with Gazebo.md",
+  "sourceDirName": ".",
+  "slug": "/Chapter6 Robot Simulation and Digital Twins with Gazebo",
+  "permalink": "/docs/Chapter6 Robot Simulation and Digital Twins with Gazebo",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Chapter6 Robot Simulation and Digital Twins with Gazebo.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter10 Vision-Language-Action and Conversational Robotics",
+    "permalink": "/docs/Chapter10 Vision-Language-Action and Conversational Robotics"
+  },
+  "next": {
+    "title": "Chapter7 High-Fidelity Visualization with Unity",
+    "permalink": "/docs/Chapter7 High-Fidelity Visualization with Unity"
+  }
+}

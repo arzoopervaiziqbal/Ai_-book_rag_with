@@ -1,0 +1,23 @@
+{
+  "id": "Chapter 07 High-Fidelity Visualization with Unity",
+  "title": "Chapter 07 High-Fidelity Visualization with Unity",
+  "description": "Unity is a powerful 3D game engine used to create realistic environments for robot interaction.",
+  "source": "@site/docs/Chapter 07 High-Fidelity Visualization with Unity.md",
+  "sourceDirName": ".",
+  "slug": "/Chapter 07 High-Fidelity Visualization with Unity",
+  "permalink": "/docs/Chapter 07 High-Fidelity Visualization with Unity",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 06 Robot Simulation and Digital Twins with Gazebo",
+    "permalink": "/docs/Chapter 06 Robot Simulation and Digital Twins with Gazebo"
+  },
+  "next": {
+    "title": "Chapter 08 NVIDIA Isaac and the AI Robot Brain",
+    "permalink": "/docs/Chapter 08 NVIDIA Isaac and the AI Robot Brain"
+  }
+}

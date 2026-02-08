@@ -1,0 +1,24 @@
+{
+  "id": "CHAPTER 3 Sensors and Perception in Physical AI",
+  "title": "CHAPTER 3 Sensors and Perception in Physical AI",
+  "description": "Sensors give robots the ability to perceive the physical world. Without sensors, robots would not be able to see, hear, or understand their surroundings.",
+  "source": "@site/docs/CHAPTER 3 Sensors and Perception in Physical AI.md",
+  "sourceDirName": ".",
+  "slug": "/CHAPTER 3 Sensors and Perception in Physical AI",
+  "permalink": "/docs/CHAPTER 3 Sensors and Perception in Physical AI",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/CHAPTER 3 Sensors and Perception in Physical AI.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Translate your site",
+    "permalink": "/docs/tutorial-extras/translate-your-site"
+  },
+  "next": {
+    "title": "Chapter1 Introduction to Physical AI",
+    "permalink": "/docs/Chapter1 Introduction to Physical AI"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "Chapter10 Vision-Language-Action and Conversational Robotics",
+  "title": "Chapter10 Vision-Language-Action and Conversational Robotics",
+  "description": "Vision-Language-Action (VLA) systems connect visual perception, language understanding, and physical actions.",
+  "source": "@site/docs/Chapter10 Vision-Language-Action and Conversational Robotics.md",
+  "sourceDirName": ".",
+  "slug": "/Chapter10 Vision-Language-Action and Conversational Robotics",
+  "permalink": "/docs/Chapter10 Vision-Language-Action and Conversational Robotics",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 09 Navigation, SLAM, and Autonomous Movement",
+    "permalink": "/docs/Chapter 09 Navigation, SLAM, and Autonomous Movement"
+  }
+}

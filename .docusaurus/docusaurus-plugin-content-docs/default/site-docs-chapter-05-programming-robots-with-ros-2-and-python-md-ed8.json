@@ -1,0 +1,23 @@
+{
+  "id": "Chapter 05 Programming Robots with ROS 2 and Python",
+  "title": "Chapter 05 Programming Robots with ROS 2 and Python",
+  "description": "Python is commonly used in ROS 2 because it is simple and flexible. Using the rclpy library, developers can write Python programs that control robot behavior.",
+  "source": "@site/docs/Chapter 05 Programming Robots with ROS 2 and Python.md",
+  "sourceDirName": ".",
+  "slug": "/Chapter 05 Programming Robots with ROS 2 and Python",
+  "permalink": "/docs/Chapter 05 Programming Robots with ROS 2 and Python",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 04 ROS 2 – The Robotic Nervous System",
+    "permalink": "/docs/Chapter 04 ROS 2 – The Robotic Nervous System"
+  },
+  "next": {
+    "title": "Chapter 06 Robot Simulation and Digital Twins with Gazebo",
+    "permalink": "/docs/Chapter 06 Robot Simulation and Digital Twins with Gazebo"
+  }
+}
